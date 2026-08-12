@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — CutoutPro</title>
+<meta name="description" content="Privacy Policy for CutoutPro — AI Background Remover.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5b5b5b;
+    --accent: #ff6b4a;
+    --border: #e7e3df;
+    --card: #faf8f6;
+    --link: #d9512f;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16130f;
+      --fg: #f2ece6;
+      --muted: #b7ada3;
+      --accent: #ff8a6c;
+      --border: #332c25;
+      --card: #1e1a15;
+      --link: #ff9b7d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 0 20px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header {
+    padding: 48px 0 24px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    font-size: 15px;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 12px 0 8px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  h2 { font-size: 20px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); }
+  strong { font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 14px;
+  }
+  caption { text-align: left; margin-bottom: 8px; }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { background: var(--card); font-weight: 600; }
+  .callout {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0 0 24px;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  code {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 0.9em;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="badge">CutoutPro</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective and last updated: August 12, 2026</p>
+  </header>
+
+  <div class="callout">
+    <p><strong>The short version:</strong> CutoutPro removes image backgrounds entirely
+    <strong>on your device</strong>. Your photos are never uploaded and we never see them. We do
+    collect a small amount of pseudonymous technical data — app usage events, crash reports, and
+    purchase status — tied to a random, anonymous device ID, never to your name, email, or an
+    account. There is no sign-up and no password.</p>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>CutoutPro (<em>"CutoutPro"</em>, <em>"the app"</em>, <em>"we"</em>, <em>"us"</em>) is an
+  offline-first AI background remover for iOS and Android, published under the bundle identifiers
+  <code>com.groklayer.cutoutpro</code> (iOS and Android). This policy explains what information
+  the app collects, why, and what choices you have. It applies to the CutoutPro mobile app only.</p>
+
+  <h2>2. Information we do <u>not</u> collect</h2>
+  <p>This is the most important section, because it's where most background-remover apps quietly
+  differ from what they claim:</p>
+  <ul>
+    <li><strong>Your photos and images.</strong> Background removal runs fully on-device using an
+    on-device AI model. The photo you import, the mask the model produces, and the image you
+    export are processed locally and are <strong>never uploaded to us or to any third party</strong>.
+    The only network request the app makes that is unrelated to your account/analytics is a
+    one-time download of the on-device AI model file itself — that is application code, not your
+    content.</li>
+    <li><strong>Your name, email address, or phone number.</strong> CutoutPro has no sign-up
+    screen, no password, and no profile. There is nothing to type in.</li>
+    <li><strong>Contacts, location, microphone, or messages.</strong> The app never requests these
+    permissions and does not access them.</li>
+  </ul>
+
+  <h2>3. Information we do collect</h2>
+  <p>The app creates an anonymous, random identifier for your install (via Firebase
+  Authentication's anonymous sign-in) the first time you open it. This identifier is a string of
+  letters and numbers — it is not linked to your name, email, or any other real-world identity —
+  and it is what ties the rows below together on our servers.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Data</th><th>What it is</th><th>Linked to you?</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>App usage events</td>
+        <td>Screens viewed, features used (e.g. cutout started/completed, export, paywall
+        viewed) via Firebase Analytics. No image content, filenames, or file paths are ever
+        included.</td>
+        <td>Pseudonymous (anonymous ID only)</td>
+      </tr>
+      <tr>
+        <td>Crash and error reports</td>
+        <td>Stack traces and device/OS info via Firebase Crashlytics, so we can fix bugs.</td>
+        <td>Pseudonymous (anonymous ID only)</td>
+      </tr>
+      <tr>
+        <td>App account record</td>
+        <td>A single Firestore document (<code>users/&#123;anonymous&nbsp;id&#125;</code>)
+        storing your subscription/purchase status and daily free-export counter.</td>
+        <td>Pseudonymous (anonymous ID only)</td>
+      </tr>
+      <tr>
+        <td>Purchase status</td>
+        <td>Whether you've unlocked the paid tier, managed via RevenueCat, keyed to the same
+        anonymous ID. Payment card details are handled entirely by Apple/Google and never reach
+        us.</td>
+        <td>Pseudonymous (anonymous ID only)</td>
+      </tr>
+      <tr>
+        <td>Device permissions</td>
+        <td>Camera and photo-library access (iOS), Camera and storage access (Android) — used
+        only to let you pick or capture a photo inside the app. Granting these does not send
+        anything to us; it only lets the app read/write files locally on your device.</td>
+        <td>No</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>4. How we use this information</h2>
+  <ul>
+    <li>To keep the app working — remembering your subscription status and daily free-export
+    count.</li>
+    <li>To diagnose and fix crashes and bugs.</li>
+    <li>To understand, in aggregate, which features are used so we can improve the app.</li>
+    <li>To process and validate in-app purchases.</li>
+  </ul>
+  <p>We do not sell your data, and we do not use it for third-party advertising or ad targeting.</p>
+
+  <h2>5. Third-party service providers</h2>
+  <p>We use the following infrastructure providers to operate the app. Each processes the
+  pseudonymous data described above under its own privacy terms:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> — Authentication (anonymous sign-in), Analytics,
+    Crashlytics, Cloud Firestore, Remote Config, and App Check.
+    (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>)</li>
+    <li><strong>RevenueCat</strong> — subscription/purchase management, keyed to the same
+    anonymous ID.
+    (<a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat privacy</a>)</li>
+    <li><strong>Apple App Store / Google Play</strong> — process payment and billing details
+    directly; we never see or store your card information.</li>
+  </ul>
+
+  <h2>6. Data retention</h2>
+  <p>Analytics and crash data are retained by our providers per their standard retention windows
+  (typically up to 14 months for Firebase Analytics). Your app account record persists until you
+  request deletion or until the underlying anonymous ID is no longer active. Uninstalling the app
+  stops all further data collection from that install.</p>
+
+  <h2>7. Your rights and choices</h2>
+  <ul>
+    <li><strong>Delete your data:</strong> because CutoutPro has no account or sign-up, uninstalling
+    the app removes your local data and anonymous ID immediately. If you'd like us to also delete
+    the associated server-side record, email us at the address below and we will remove it.</li>
+    <li><strong>Access or export:</strong> contact us and we'll provide what we hold against your
+    anonymous ID, to the extent it can be located.</li>
+    <li><strong>Opt out of analytics:</strong> you can limit ad tracking and analytics at the OS
+    level via your device's privacy settings, which the app respects.</li>
+  </ul>
+  <p>If you are in the EEA/UK, these are your rights under the GDPR; if you are a California
+  resident, these map to your rights under the CCPA/CPRA. Because we hold no directly-identifying
+  information, most requests are fulfilled by matching the anonymous ID from your device.</p>
+
+  <h2>8. Children's privacy</h2>
+  <p>CutoutPro is not directed at children under 13 (or the equivalent minimum age in your
+  jurisdiction), and we do not knowingly collect personal information from children. If you
+  believe a child has provided us information, contact us and we will delete it.</p>
+
+  <h2>9. Security</h2>
+  <p>Data in transit to our providers is encrypted (TLS). Access to backend data is restricted
+  and governed by server-side rules — for example, your subscription status can only be written
+  by our verified purchase webhook, never directly by the app.</p>
+
+  <h2>10. International data transfers</h2>
+  <p>Our service providers may process and store data on servers located outside your country of
+  residence, including in the United States, under their respective data-processing agreements
+  and safeguards.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy as the app changes. We'll update the "last updated" date above when
+  we do. Material changes will be reflected here before they take effect.</p>
+
+  <h2>12. Contact us</h2>
+  <p>Questions, feedback, or a data request? Email
+  <a href="mailto:asimsafeer75@gmail.com">asimsafeer75@gmail.com</a>.</p>
+
+  <footer>
+    <p><a href="../">&larr; CutoutPro legal</a></p>
+  </footer>
+</main>
+</body>
+</html>
